@@ -27,4 +27,4 @@ Welcome to 30 Days of Code!
 ===
 
 ###### Solution
-[[`Java`|day-0-hello-world-java-solution]]
+[[`Java`|Day-0:-Hello,-World.-(Java-solution)]]
