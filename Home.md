@@ -33,3 +33,9 @@
 - [ ] [Day 27: Testing](https://github.com/Ahavaz/hacker-rank/blob/master/src/domains/tutorials/_30DaysOfCode/Day)
 - [ ] [Day 28: RegEx, Patterns, and Intro to Databases](https://github.com/Ahavaz/hacker-rank/blob/master/src/domains/tutorials/_30DaysOfCode/Day)
 - [ ] [Day 29: Bitwise AND](https://github.com/Ahavaz/hacker-rank/blob/master/src/domains/tutorials/_30DaysOfCode/Day)
+
+---
+
+### Project Euler
+
+1. [[Multiples of 3 and 5]] [`Java`](https://github.com/Ahavaz/hacker-rank/blob/master/src/contests/projectEuler/_001MultiplesOf3And5/Solution.java)
