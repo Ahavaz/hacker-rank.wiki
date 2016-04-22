@@ -8,21 +8,21 @@ Find the sum of all the multiples of 3 or 5 below *N*.
 **Input Format**  
 First line contains *T* that denotes the number of test cases. This is followed by *T* lines, each containing an integer, *N*.
 
-##### Output Format 
+**Output Format**  
 For each test case, print an integer that denotes the sum of all the multiples of 3 or 5 below *N*.
 
-##### Constraints 
+**Constraints**  
 1 ≤ *T* ≤ 10⁵  
 1 ≤ *N* ≤ 10⁹
 
-##### Sample Input
+**Sample Input**  
 ```
 2
 10
 100
 ```
 
-##### Sample Output
+**Sample Output**  
 ```
 23
 2318
@@ -30,5 +30,5 @@ For each test case, print an integer that denotes the sum of all the multiples o
 
 ===
 
-###### Solution
+**Solution**  
 [`Java`](https://github.com/Ahavaz/hacker-rank/blob/master/src/contests/projectEuler/_001MultiplesOf3And5/Solution.java)
