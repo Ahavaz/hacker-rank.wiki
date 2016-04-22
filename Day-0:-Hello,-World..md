@@ -28,4 +28,3 @@ Welcome to 30 Days of Code!
 
 ###### Solution
 [`Java`](https://github.com/Ahavaz/hacker-rank/blob/master/src/domains/tutorials/_30DaysOfCode/Day00HelloWorld/Solution.java)
-[`C#`]()
