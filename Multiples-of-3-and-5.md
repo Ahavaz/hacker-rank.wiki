@@ -12,8 +12,8 @@ First line contains *T* that denotes the number of test cases. This is followed 
 For each test case, print an integer that denotes the sum of all the multiples of 3 or 5 below *N*.
 
 ##### Constraints 
-*1 ≤ T ≤ 105*
-*1 ≤ N ≤ 109*
+1 ≤ *T* ≤ 105  
+1 ≤ *N* ≤ 109
 
 ##### Sample Input
 ```
