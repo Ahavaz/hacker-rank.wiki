@@ -27,6 +27,7 @@ Welcome to 30 Days of Code!
 ===
 
 ###### Solution
+
 **`Java`**
 ```java
 import java.util.Scanner;
@@ -42,20 +43,3 @@ public class Solution {
 		System.out.println(inputString);
 	}
 }
-
-```**`Java`**
-```java
-import java.util.Scanner;
-
-public class Solution {
-	public static void main(String[] args) {
-		Scanner in = new Scanner(System.in);
-		String inputString = in.nextLine();
-		in.close();
-
-		System.out.println("Hello, World.");
-
-		System.out.println(inputString);
-	}
-}
-```
