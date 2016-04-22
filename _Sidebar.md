@@ -2,6 +2,8 @@
 
 [[Hacker Rank :octocat:|Home#hacker-rank-octocat]]
 
+---
+
 - ### [[30 Days of Code|Home#30-days-of-code]]
 
 - ### [[Project Euler|Home#project-euler]]
