@@ -1,6 +1,7 @@
 # Hacker Rank :octocat:
 
-### 30 Days of Code `Java`
+### 30 Days of Code
+`Java`
 
 - [x] [[Day 0: Hello, World.]]
 - [x] [Day 1: Data Types](https://github.com/Ahavaz/hacker-rank/blob/master/src/domains/tutorials/_30DaysOfCode/Day01DataTypes/Solution.java)
