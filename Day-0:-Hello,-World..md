@@ -53,10 +53,9 @@ using System;
 using System.Collections.Generic;
 using System.IO;
 
-public class Solution {
+class Solution {
     static void Main(String[] args) {
-        String inputString;
-        inputString = Console.ReadLine();
+        String inputString = Console.ReadLine();
         
         Console.WriteLine("Hello, World.");
         
