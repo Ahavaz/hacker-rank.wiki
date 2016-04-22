@@ -30,5 +30,5 @@ For each test case, print an integer that denotes the sum of all the multiples o
 
 ===
 
-###### Solution  
+###### Solution
 [`Java`](https://github.com/Ahavaz/hacker-rank/blob/master/src/contests/projectEuler/_001MultiplesOf3And5/Solution.java)
