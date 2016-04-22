@@ -1,6 +1,6 @@
 > [[Home]] ▸ [[30 Days of Code]] ▸ **Day 0: Hello, World.**
 
-===
+---
 
 ##### Task 
 To complete this challenge, you must save a line of input from stdin to a variable, print `Hello, World.` on a single line, and finally print the value of your variable on a second line.
@@ -26,7 +26,7 @@ Hello, World.
 Welcome to 30 Days of Code!
 ```
 
----
+===
 
 ###### Solution
 [`Java`](https://github.com/Ahavaz/hacker-rank/blob/master/src/domains/tutorials/_30DaysOfCode/Day00HelloWorld/Solution.java)
