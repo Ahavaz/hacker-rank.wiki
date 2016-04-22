@@ -27,4 +27,4 @@ Welcome to 30 Days of Code!
 ===
 
 ###### Solution
-`[[Java|Day-0:-Hello,-World.-(Java-solution)]]`
+[`Java`](https://github.com/Ahavaz/hacker-rank/wiki/Day-0:-Hello,-World.-(Java-solution))
