@@ -2,7 +2,7 @@
 
 ### 30 Days of Code `Java`
 
-- [x] [Day 0: Hello, World.](https://github.com/Ahavaz/hacker-rank/blob/master/src/domains/tutorials/_30DaysOfCode/Day00HelloWorld/Solution.java)
+- [x] [[Day 0: Hello, World.]]
 - [x] [Day 1: Data Types](https://github.com/Ahavaz/hacker-rank/blob/master/src/domains/tutorials/_30DaysOfCode/Day01DataTypes/Solution.java)
 - [x] [Day 2: Operators](https://github.com/Ahavaz/hacker-rank/blob/master/src/domains/tutorials/_30DaysOfCode/Day02Operators/Solution.java)
 - [x] [Day 3: Intro to Conditional Statements](https://github.com/Ahavaz/hacker-rank/blob/master/src/domains/tutorials/_30DaysOfCode/Day03ConditionalStatements/Solution.java)
