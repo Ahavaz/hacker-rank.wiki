@@ -48,7 +48,7 @@ public class Solution {
 ===  
 
 **`C#`**
-```
+```c#
 using System;
 using System.Collections.Generic;
 using System.IO;
