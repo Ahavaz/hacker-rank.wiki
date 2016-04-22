@@ -24,7 +24,7 @@ Hello, World.
 Welcome to 30 Days of Code!
 ```
 
-===
+---
 
 ###### Solution
 
@@ -42,6 +42,7 @@ public class Solution {
 
 		System.out.println(inputString);
 	}
-}  
+}
+```
 
 **`C#`**
