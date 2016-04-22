@@ -4,5 +4,4 @@
 ===
 
 [[30 Days of Code|Home#30-days-of-code]]
-
--[[Day 0: Hello, World.]]
+1. [[Day 0: Hello, World.]]
