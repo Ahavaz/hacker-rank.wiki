@@ -1,4 +1,4 @@
-> [[Home]] ▸ [[30 Days of Code]] ▸ **Day 0: Hello, World.**
+> [[Home]] ▸ [[30 Days of Code|wiki#30-days-of-code-java]] ▸ **Day 0: Hello, World.**
 
 ---
 
