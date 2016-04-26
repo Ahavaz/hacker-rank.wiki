@@ -20,7 +20,7 @@ Welcome to 30 Days of Code!
 
 **Sample Output**  
 ```
-Hello, World. 
+Hello, World.
 Welcome to 30 Days of Code!
 ```
 
@@ -28,24 +28,49 @@ Welcome to 30 Days of Code!
 
 ###### Solution
 
-**`Java`**
-```java
-import java.util.Scanner;
+**`C`**
+```c
+#include <stdio.h>
+#include <string.h>
+#include <math.h>
+#include <stdlib.h>
 
-public class Solution {
-	public static void main(String[] args) {
-		Scanner in = new Scanner(System.in);
-		String inputString = in.nextLine();
-		in.close();
+int main() {
+   char inputString[105];
+   scanf("%[^\n]", inputString);
 
-		System.out.println("Hello, World.");
+   printf("Hello, World.\n");
 
-		System.out.println(inputString);
-	}
+   printf("%s\n", inputString);
+
+   return 0;
 }
 ```
 
-===  
+===
+
+**`C++`**
+```c++
+#include <cmath>
+#include <cstdio>
+#include <vector>
+#include <iostream>
+#include <algorithm>
+using namespace std;
+
+int main() {
+  string inputString;
+  getline(cin, inputString);
+
+  cout << "Hello, World." << endl;
+
+  cout << inputString << endl;
+
+  return 0;
+}
+```
+
+===
 
 **`C#`**
 ```c#
@@ -54,12 +79,42 @@ using System.Collections.Generic;
 using System.IO;
 
 class Solution {
-    static void Main(String[] args) {
-        String inputString = Console.ReadLine();
-        
-        Console.WriteLine("Hello, World.");
-        
-        Console.WriteLine(inputString);
-    }
+  static void Main(String[] args) {
+    String inputString = Console.ReadLine();
+
+    Console.WriteLine("Hello, World.");
+
+    Console.WriteLine(inputString);
+  }
 }
+```
+
+===
+
+**`Java`**
+```java
+import java.util.Scanner;
+
+public class Solution {
+  public static void main(String[] args) {
+    Scanner in = new Scanner(System.in);
+    String inputString = in.nextLine();
+    in.close();
+
+    System.out.println("Hello, World.");
+
+    System.out.println(inputString);
+  }
+}
+```
+
+===  
+
+**`Swift`**
+```swift
+let inputString = readLine()!
+
+print("Hello, World.")
+
+print(inputString)
 ```
