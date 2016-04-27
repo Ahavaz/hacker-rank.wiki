@@ -2,16 +2,14 @@
 
 # Hacker Rank
 
-Tutorials
+[[Tutorials|Home#tutorials]]
 
-- [[30 Days of Code|Home#30-days-of-code]]
+- [[30 Days of Code]]
 
-
-Algorithms
+[[Algorithms|Home#algorithms]]
 
 - [[Warmup|Home#warmup]]
 
-
-Contests
+[[Contests|Home#contests]]
 
 - [[Project Euler|Home#project-euler]]
