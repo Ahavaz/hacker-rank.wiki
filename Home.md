@@ -237,5 +237,5 @@
 [`C`]()
 [`C++`]()
 [`C#`]()
-[`Java`](https://github.com/Ahavaz/hacker-rank/blob/master/src/contests/projectEuler/_001MultiplesOf3And5/Solution.java)
+[`Java`](https://github.com/Ahavaz/hacker-rank/blob/master/src/contests/projectEuler/_001_multiples_of_3_and_5/Solution.java)
 [`Swift`]()
