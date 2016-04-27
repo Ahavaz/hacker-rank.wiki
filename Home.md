@@ -216,6 +216,21 @@
 
 ---
 
+## Algorithms
+
+### Warmup
+
+- [x] [[Solve Me First]]
+[`C`]()
+[`C++`]()
+[`C#`]()
+[`Java`](https://github.com/Ahavaz/hacker-rank/blob/master/src/domains/algorithms/warmup/solve_me_first/Solution.java)
+[`Swift`]()
+
+---
+
+## Contests
+
 ### Project Euler
 
 1. [[Multiples of 3 and 5]]
