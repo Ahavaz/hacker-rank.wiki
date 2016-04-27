@@ -1,4 +1,4 @@
-> [[Hacker Rank|Home#hacker-rank-octocat]] ▸ [[Project Euler|Home#project-euler]] ▸ **Multiples of 3 and 5**
+> [[Hacker Rank|Home#hacker-rank-octocat]] ▸ [[Contests|Home#contests]] ▸ [[Project Euler|Home#project-euler]] ▸ **Multiples of 3 and 5**
 
 **Task**  
 If we list all the natural numbers below 10 that are multiples of 3 or 5, we get 3, 5, 6 and 9. The sum of these multiples is 23.
