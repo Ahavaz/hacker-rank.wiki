@@ -9,6 +9,7 @@
 [[Algorithms|Home#algorithms]]
 
 - [[Warmup]]
+- [[Implementation]]
 
 [[Contests|Home#contests]]
 
