@@ -28,7 +28,31 @@ For each test case, print an integer that denotes the sum of all the multiples o
 2318
 ```
 
-===
+---
 
 ###### Solution
 
+**`Java`**
+```java
+import java.util.Scanner;
+
+public class Solution {
+	public static void main(String[] args) {
+		Scanner in = new Scanner(System.in);
+		int t = in.nextInt();
+
+		while (t-- > 0) {
+			int n = in.nextInt();
+			long sum = 0;
+			long maxBy3 = (n - 1) / 3;
+			long maxBy5 = (n - 1) / 5;
+			long maxBy15 = (n - 1) / 15;
+			sum += 3 * maxBy3 * (1 + maxBy3) / 2;
+			sum += 5 * maxBy5 * (1 + maxBy5) / 2;
+			sum -= 15 * maxBy15 * (1 + maxBy15) / 2;
+			System.out.println(sum);
+		}
+		in.close();
+	}
+}
+```
