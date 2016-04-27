@@ -4,14 +4,14 @@
 
 - [[30 Days of Code]]
 
----
+===
 
 ### Algorithms
 
 - [[Warmup]]
 - [[Implementation]]
 
----
+===
 
 ### Contests
 
