@@ -9,9 +9,10 @@
 ### Algorithms
 
 [[Warmup]]
+[[Implementation]]
 
 ---
 
 ### Contests
 
-[[Project Euler]]
+[[ProjectEuler+]]
