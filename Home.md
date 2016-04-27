@@ -2,17 +2,17 @@
 
 ### Tutorials
 
-[[30 Days of Code]]
+- [[30 Days of Code]]
 
 ---
 
 ### Algorithms
 
-[[Warmup]]
-[[Implementation]]
+- [[Warmup]]
+- [[Implementation]]
 
 ---
 
 ### Contests
 
-[[ProjectEuler+]]
+- [[ProjectEuler+]]
