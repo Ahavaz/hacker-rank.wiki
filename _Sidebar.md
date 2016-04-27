@@ -8,8 +8,8 @@
 
 [[Algorithms|Home#algorithms]]
 
-- [[Warmup|Home#warmup]]
+- [[Warmup]]
 
 [[Contests|Home#contests]]
 
-- [[Project Euler|Home#project-euler]]
+- [[ProjectEuler+]]
