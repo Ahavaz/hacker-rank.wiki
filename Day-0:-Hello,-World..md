@@ -31,9 +31,6 @@ Welcome to 30 Days of Code!
 **`C`**
 ```c
 #include <stdio.h>
-#include <string.h>
-#include <math.h>
-#include <stdlib.h>
 
 int main() {
    char inputString[105];
@@ -51,11 +48,8 @@ int main() {
 
 **`C++`**
 ```c++
-#include <cmath>
-#include <cstdio>
-#include <vector>
 #include <iostream>
-#include <algorithm>
+
 using namespace std;
 
 int main() {
@@ -75,8 +69,6 @@ int main() {
 **`C#`**
 ```c#
 using System;
-using System.Collections.Generic;
-using System.IO;
 
 class Solution {
   static void Main(String[] args) {
