@@ -16,18 +16,18 @@
 ####  Algorithms
 | # | Problem | Solution |
 |:---:|---|---|
- 1 | [Sorting: Bubble Sort](https://www.hackerrank.com/challenges/ctci-bubble-sort) | [:floppy_disk:](https://github.com/Ahavaz/hacker-rank/blob/master/src/domains/tutorials/cracking_the_coding_interview/day_00_hello_world) `Java`
- 2 | [Sorting: Comparator](https://www.hackerrank.com/challenges/ctci-comparator-sorting) | [:floppy_disk:](https://github.com/Ahavaz/hacker-rank/blob/master/src/domains/tutorials/cracking_the_coding_interview/day_01_data_types/Solution.java) `Java`
- 3 | [Merge Sort: Counting Inversions](https://www.hackerrank.com/challenges/ctci-merge-sort) | [:floppy_disk:](https://github.com/Ahavaz/hacker-rank/blob/master/src/domains/tutorials/cracking_the_coding_interview/day_02_operators/Solution.java) `Java`
- 4 | [Binary Search: Ice Cream Parlor](https://www.hackerrank.com/challenges/ctci-ice-cream-parlor) | [:floppy_disk:](https://github.com/Ahavaz/hacker-rank/blob/master/src/domains/tutorials/cracking_the_coding_interview/day_03_conditional_statements/Solution.java) `Java`
- 5 | [DFS: Connected Cell in a Grid](https://www.hackerrank.com/challenges/ctci-connected-cell-in-a-grid) | [:floppy_disk:](https://github.com/Ahavaz/hacker-rank/blob/master/src/domains/tutorials/cracking_the_coding_interview/day_04_class_vs_instance/Solution.java) `Java`
- 6 | [BFS: Shortest Reach in a Graph](https://www.hackerrank.com/challenges/ctci-bfs-shortest-reach) | [:floppy_disk:](https://github.com/Ahavaz/hacker-rank/blob/master/src/domains/tutorials/cracking_the_coding_interview/day_05_loops/Solution.java) `Java`
+ 1 | [Sorting: Bubble Sort](https://www.hackerrank.com/challenges/ctci-bubble-sort) | [:floppy_disk:](https://github.com/Ahavaz/hacker-rank/blob/master/src/domains/tutorials/cracking_the_coding_interview/sorting_bubble_sort/Solution.java) `Java`
+ 2 | [Sorting: Comparator](https://www.hackerrank.com/challenges/ctci-comparator-sorting) | [:floppy_disk:](https://github.com/Ahavaz/hacker-rank/blob/master/src/domains/tutorials/cracking_the_coding_interview/sorting_comparator/Solution.java) `Java`
+ 3 | [Merge Sort: Counting Inversions](https://www.hackerrank.com/challenges/ctci-merge-sort) | [:floppy_disk:](https://github.com/Ahavaz/hacker-rank/blob/master/src/domains/tutorials/cracking_the_coding_interview/merge_sort_counting_inversions/Solution.java) `Java`
+ 4 | [Binary Search: Ice Cream Parlor](https://www.hackerrank.com/challenges/ctci-ice-cream-parlor) | [:floppy_disk:](https://github.com/Ahavaz/hacker-rank/blob/master/src/domains/tutorials/cracking_the_coding_interview/binary_search_ice_cream_parlor/Solution.java) `Java`
+ 5 | [DFS: Connected Cell in a Grid](https://www.hackerrank.com/challenges/ctci-connected-cell-in-a-grid) | [:floppy_disk:](https://github.com/Ahavaz/hacker-rank/blob/master/src/domains/tutorials/cracking_the_coding_interview/dfs_connected_cell_in_a_grid/Solution.java) `Java`
+ 6 | [BFS: Shortest Reach in a Graph](https://www.hackerrank.com/challenges/ctci-bfs-shortest-reach) | [:floppy_disk:](https://github.com/Ahavaz/hacker-rank/blob/master/src/domains/tutorials/cracking_the_coding_interview/bfs_shortest_reach_in_a_graph/Solution.java) `Java`
 
 ####  Techniques/Concepts
 | # | Problem | Solution |
 |:---:|---|---|
- 1 | [Time Complexity: Primality](https://www.hackerrank.com/challenges/ctci-big-o) | [:floppy_disk:](https://github.com/Ahavaz/hacker-rank/blob/master/src/domains/tutorials/cracking_the_coding_interview/day_00_hello_world) `Java`
- 2 | [Recursion: Fibonacci Numbers](https://www.hackerrank.com/challenges/ctci-fibonacci-numbers) | [:floppy_disk:](https://github.com/Ahavaz/hacker-rank/blob/master/src/domains/tutorials/cracking_the_coding_interview/day_01_data_types/Solution.java) `Java`
- 3 | [Recursion: Davis' Staircase](https://www.hackerrank.com/challenges/ctci-recursive-staircase) | [:floppy_disk:](https://github.com/Ahavaz/hacker-rank/blob/master/src/domains/tutorials/cracking_the_coding_interview/day_02_operators/Solution.java) `Java`
- 4 | [DP: Coin Change](https://www.hackerrank.com/challenges/ctci-coin-change) | [:floppy_disk:](https://github.com/Ahavaz/hacker-rank/blob/master/src/domains/tutorials/cracking_the_coding_interview/day_03_conditional_statements/Solution.java) `Java`
- 5 | [Bit Manipulation: Lonely Integer](https://www.hackerrank.com/challenges/ctci-lonely-integer) | [:floppy_disk:](https://github.com/Ahavaz/hacker-rank/blob/master/src/domains/tutorials/cracking_the_coding_interview/day_04_class_vs_instance/Solution.java) `Java`
+ 1 | [Time Complexity: Primality](https://www.hackerrank.com/challenges/ctci-big-o) | [:floppy_disk:](https://github.com/Ahavaz/hacker-rank/blob/master/src/domains/tutorials/cracking_the_coding_interview/time_complexity_primality/Solution.java) `Java`
+ 2 | [Recursion: Fibonacci Numbers](https://www.hackerrank.com/challenges/ctci-fibonacci-numbers) | [:floppy_disk:](https://github.com/Ahavaz/hacker-rank/blob/master/src/domains/tutorials/cracking_the_coding_interview/recursion_fibonacci_numbers/Solution.java) `Java`
+ 3 | [Recursion: Davis' Staircase](https://www.hackerrank.com/challenges/ctci-recursive-staircase) | [:floppy_disk:](https://github.com/Ahavaz/hacker-rank/blob/master/src/domains/tutorials/cracking_the_coding_interview/recursion_davis_staircase/Solution.java) `Java`
+ 4 | [DP: Coin Change](https://www.hackerrank.com/challenges/ctci-coin-change) | [:floppy_disk:](https://github.com/Ahavaz/hacker-rank/blob/master/src/domains/tutorials/cracking_the_coding_interview/dp_coin_change/Solution.java) `Java`
+ 5 | [Bit Manipulation: Lonely Integer](https://www.hackerrank.com/challenges/ctci-lonely-integer) | [:floppy_disk:](https://github.com/Ahavaz/hacker-rank/blob/master/src/domains/tutorials/cracking_the_coding_interview/bit_manipulation_lonely_integer/Solution.java) `Java`
